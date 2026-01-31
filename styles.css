@@ -141,6 +141,30 @@ header h1 {
     word-break: break-word;
 }
 
+.star-rating {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 1rem;
+}
+
+.star-rating .star {
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: transform 0.1s, color 0.2s;
+}
+
+.star-rating .star.empty {
+    color: #3a3a5a;
+}
+
+.star-rating .star.filled {
+    color: #ffc107;
+}
+
+.star-rating .star:hover {
+    transform: scale(1.2);
+}
+
 .btn-delete {
     padding: 0.6rem 1rem;
     background-color: transparent;
